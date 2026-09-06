@@ -1,27 +1,57 @@
-# portfolio-web
-Meus projetos web e estudos práticos
+# 💻 portfolio-web
+
+> Meus projetos web, estudos práticos e evolução na programação.
 
 ## 👋 Olá! Eu sou o João
 
-Sou um desenvolvedor iniciante focado em **Desenvolvimento Web**, com interesse em criar soluções simples, funcionais e bem apresentadas.
+Sou **estudante de programação e desenvolvedor Web em formação**, atualmente focado em aprender e aprimorar minhas habilidades em desenvolvimento de sites e aplicações.
 
-Atualmente, estou desenvolvendo projetos práticos para ganhar experiência real, melhorar minhas habilidades e oferecer serviços de criação de sites e aplicações web.
+Tenho estudado programação de forma prática, criando projetos próprios para colocar meus conhecimentos em prática, desenvolver minha lógica e acompanhar minha evolução.
 
-## 🚀 Tecnologias e conhecimentos
-- HTML
-- CSS
-- JavaScript
-- React (em aprendizado)
-- Node.js (nível básico)
+Meu objetivo é transformar cada projeto em uma nova oportunidade de aprendizado e, futuramente, atuar profissionalmente na área de tecnologia.
+
+## 🚀 Tecnologias
+
+Atualmente, meus estudos estão focados em:
+
+* HTML5
+* CSS3
+* JavaScript
+* React — em aprendizado
+* Node.js — conhecimentos básicos
 
 ## 📂 Projetos
-Neste perfil você encontrará projetos como:
-- Landing pages para divulgação de produtos ou serviços
-- Sites comerciais simples para pequenos negócios
-- Aplicações web focadas em funcionalidade e usabilidade
 
-Cada projeto aqui representa meu processo de aprendizado e evolução como desenvolvedor.
+Neste repositório você encontrará projetos desenvolvidos durante minha jornada de aprendizado, incluindo:
+
+* 🌐 Landing Pages
+* 🏢 Sites para pequenos negócios
+* 💻 Projetos de desenvolvimento Web
+* 🧪 Projetos de estudo e prática
+* 🚀 Experimentos com novas tecnologias
+
+Cada projeto representa uma etapa da minha evolução como desenvolvedor.
+
+## 📚 Em constante aprendizado
+
+Estou continuamente estudando novos conceitos, praticando programação e buscando melhorar minhas habilidades.
+
+Atualmente, meu foco está em:
+
+**Desenvolvimento Web → Lógica de Programação → JavaScript → Frameworks → Desenvolvimento de aplicações**
+
+## 🎯 Meu objetivo
+
+Construir uma base sólida em programação, desenvolver projetos cada vez melhores e evoluir de **estudante para desenvolvedor profissional**.
 
 ## 📬 Contato
-Caso tenha interesse em conversar sobre projetos, colaborações ou serviços, entre em contato comigo pelo GitHub.  
-Outros meios podem ser disponibilizados conforme necessário.
+
+Caso queira conversar sobre projetos, ideias, colaboração ou desenvolvimento Web, fique à vontade para entrar em contato comigo através do GitHub.
+
+---
+
+### ⚡ João Paneto
+
+**Estudante de Programação • Desenvolvedor Web em formação**
+
+> `Aprendendo. Criando. Evoluindo.`
